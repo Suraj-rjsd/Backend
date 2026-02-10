@@ -1,0 +1,97 @@
+*{
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+html, body,
+#root{
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+.post-section{
+  display: flex;
+flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: rgb(214, 241, 241);
+}
+.post-section form{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 300px;
+
+}
+.post-section form input,
+.post-section form textarea{
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+
+.post-section form button{
+  padding: 10px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.post-section form button:hover{
+  background-color: #0056b3;
+}
+
+.feed-section{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+
+}
+.feed-section img{
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  margin-left: 10px;
+}
+
+.post-card{
+  height: 350px;
+  width: 300px;
+  background-color: rgb(207, 235, 233);
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;
+}
+.post-card p{
+  margin-top: 10px;
+  font-size: 14px;
+  color: #000000;
+}
+
+.del{
+  margin-top:10px;
+  padding: 5px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+  position: absolute;
+  bottom: 4px;
+  right: 5px;
+}
