@@ -1,6 +1,9 @@
 const express = require('express');
 const connectDB = require('./db/db');
 const Note = require('./models/note.model');
+const dotenv = require('dotenv');
+dotenv.config();
+
 
 //DB Connection
 connectDB();
